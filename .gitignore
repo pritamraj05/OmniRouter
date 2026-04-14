@@ -3,3 +3,7 @@ __pycache__/
 *.pyo
 venv/
 .env
+.env
+__pycache__/
+*.pyc
+*.log

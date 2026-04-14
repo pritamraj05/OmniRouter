@@ -1,1 +1,5 @@
-httpx>=0.24.1
+fastapi
+uvicorn
+httpx
+python-dotenv
+asyncio
